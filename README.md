@@ -110,3 +110,5 @@ plant-shop/
 | Dark | `#1A2E1B` |
 | Body Font | DM Sans |
 | Display Font | Playfair Display |
+
+https://plants-shops.netlify.app/
